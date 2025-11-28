@@ -1,0 +1,113 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #eef1f6;
+    display: flex;
+}
+
+.modern-sidebar {
+    width: 240px;
+    min-height: 100vh;
+    background: #212529;
+    color: white;
+    padding: 25px;
+    position: fixed;
+}
+
+.modern-sidebar h3 {
+    margin-bottom: 30px;
+}
+
+.modern-sidebar ul {
+    padding-left: 0;
+}
+
+.modern-sidebar li {
+    list-style: none;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.modern-sidebar li:hover,
+.modern-sidebar .active {
+    background: #495057;
+}
+.main-content {
+    width: 100%;
+    margin-left: 240px;
+    padding: 30px;
+}
+
+.topbar {
+    background: white;
+    padding: 18px;
+    border-radius: 12px;
+    font-weight: 600;
+}
+
+.modern-card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.06);
+}
+
+.modern-input {
+    border-radius: 10px;
+    border: 1px solid #ced4da;
+    transition: 0.3s;
+}
+
+.modern-input:focus {
+    border-color: #4c6ef5;
+    box-shadow: 0 0 0 3px rgba(76,110,245,0.25);
+}
+
+.modern-btn {
+    background: #4c6ef5;
+    color: white;
+    border-radius: 10px;
+    padding: 10px 20px;
+}
+
+.modern-btn:hover {
+    background: #3b5bdb;
+}
+
+
+.modern-table {
+    width: 100%;
+}
+
+.modern-table thead {
+    background: #4c6ef5;
+    color: white;
+}
+
+.modern-table tbody tr {
+    transition: 0.3s;
+}
+
+.modern-table tbody tr:hover {
+    background: #f1f3ff;
+}
+
+@media (max-width: 768px) {
+    .modern-sidebar {
+        width: 180px;
+    }
+    .main-content {
+        margin-left: 180px;
+        padding: 20px;
+    }
+}
+
+@media (max-width: 500px) {
+    .modern-sidebar {
+        display: none;
+    }
+    .main-content {
+        margin-left: 0;
+    }
+}

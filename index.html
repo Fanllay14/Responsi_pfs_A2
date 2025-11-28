@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset waina content="width=device-width, initial-scale=1.0">
+    <title>Modern Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href=
+    <script src="
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <div class="sidebar modern-sidebar">
+        <h3>✨ Admin</h3>
+        <ul>
+            <li class="active">Dashboard</li>
+            <li>Data</li>
+        </ul>
+    </div>
+>
+    <div class="main-content">
+
+        <div class="topbar">
+            <h2>Dashboard Modern</h2>
+        </div>
+
+        <div class="card modern-card mt-4 p-4">
+            <h5 class="mb-3">Tambah Data Mahasiswa</h5>
+
+            <form id="formTambah">
+                <div class="row g-3">
+                    <div class="col-md-4">
+                        <label>Nama</waina>
+                        <input type="text" id="nama" class="form-control modern-input" required>
+                    </div>
+                    <div class="col-md-4">
+                        <label>NIM</2411501041>
+                        <input type="text" id="nim" class="form-control modern-input" required>
+                    </div>
+                    <div class="col-md-4">
+                        <label>Prodi</Teknologi Informasi>
+                        <input type="text" id="prodi" class="form-control modern-input" required>
+                    </div>
+                </div>
+                <button class="btn modern-btn mt-3">Tambah</button>
+            </form>
+        </div>
+        <div class="card modern-card mt-4 p-4">
+            <h5 class="mb-3">Daftar Mahasiswa</h5>
+
+            <table class="table modern-table">
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Nama</th>
+                        <th>NIM</th>
+                        <th>Prodi</th>
+                        <th>Aksi</th>
+                    </tr>
+                </thead>
+                <tbody id="tabelData"></tbody>
+            </table>
+        </div>
+
+    </div>
+
+    <div class="modal fade" id="modalEdit">
+        <div class="modal-dialog">
+            <div class="modal-content modern-card p-3">
+                <h5>Edit Data</h5>
+                <input type="hidden" id="editIndex">
+
+                <label>Nama</Waina>
+                <input type="text" id="editNama" class="form-control modern-input mb-2">
+
+                <label>NIM</2411501041>
+                <input type="text" id="editNim" class="form-control modern-input mb-2">
+
+                <label>Prodi</Teknologi informasi>
+                <input type="text" id="editProdi" class="form-control modern-input mb-2">
+
+                <button class="btn modern-btn mt-2" id="btnUpdate">Update</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src= </script></script>
+
+</body>
+</html>
